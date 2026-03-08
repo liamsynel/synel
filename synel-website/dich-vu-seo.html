@@ -1,0 +1,416 @@
+<!DOCTYPE html><html lang="vi"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="auto.title.dich-vu-seo.1568">Dịch vụ SEO Tổng thể - Synel Agency</title>
+    <meta name="description" content="Dịch vụ SEO tổng thể chuyên nghiệp, giúp website lên top Google bền vững.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      .seo-process {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        margin-top: 40px;
+      }
+      .seo-step {
+        background: var(--card-bg);
+        backdrop-filter: blur(10px);
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: var(--shadow-sm);
+        display: flex;
+        gap: 20px;
+        border: 1px solid var(--border-color);
+      }
+      .seo-step-icon {
+        width: 60px;
+        height: 60px;
+        background: rgba(128, 0, 32, 0.1);
+        color: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        flex-shrink: 0;
+      }
+      @media (max-width: 768px) {
+        .seo-process {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-cream">
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="loader">
+        <div class="loader-circle"></div>
+        <div class="loader-text" data-i18n="auto.div.dich-vu-seo.2649">Synel.</div>
+      </div>
+    </div>
+
+    <!-- Three.js Background Container -->
+    <div id="three-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="trang-chu.html" class="logo" data-i18n="auto.dich-vu-seo.369">Synel.</a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="trang-chu.html" class="nav-link" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="gioi-thieu.html" class="nav-link" data-i18n="nav.about">Giới thiệu</a></li>
+            <li><a href="dich-vu.html" class="nav-link active" data-i18n="nav.services">Dịch vụ</a></li>
+            <li><a href="du-an.html" class="nav-link" data-i18n="nav.portfolio">Dự án</a></li>
+            <li><a href="bai-viet.html" class="nav-link" data-i18n="nav.blog">Blog</a></li>
+            <li><a href="lien-he.html" class="nav-link" data-i18n="nav.contact">Liên hệ</a></li>
+            <li><a href="lien-he.html" class="btn btn-primary" data-i18n="nav.consult">Tư vấn</a></li>
+            
+            <li class="lang-switcher-li">
+              <button id="lang-toggle" class="lang-btn" aria-label="Toggle Language">
+                <span class="lang-text" data-i18n="auto.dich-vu-seo.371">EN</span>
+              </button>
+            </li>
+            <li class="dark-mode-li">
+              <button id="dark-mode-toggle" class="dark-mode-btn" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+        </nav>
+        <div class="mobile-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="auto.dich-vu-seo.372">Dịch vụ SEO Tổng thể</h1>
+        <p class="section-desc" data-i18n="auto.dich-vu-seo.373">
+          Chiếm lĩnh vị trí top đầu trên công cụ tìm kiếm, thu hút hàng ngàn
+          khách hàng tiềm năng mỗi tháng một cách tự nhiên và bền vững.
+        </p>
+      </div>
+    </section>
+
+    <!-- Details Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="about-preview">
+          <div class="about-content" data-aos="fade-right">
+            <h2 data-i18n="auto.dich-vu-seo.374">SEO Tổng thể là gì?</h2>
+            <p data-i18n="auto.dich-vu-seo.375">
+              Khác với SEO từ khóa chỉ tập trung vào một vài từ khóa ngắn, SEO
+              tổng thể là chiến lược tối ưu hóa toàn diện website, bao phủ hàng
+              trăm, hàng ngàn từ khóa liên quan đến ngành nghề kinh doanh của
+              bạn.
+            </p>
+
+            <ul class="service-features mt-20">
+              <li data-i18n="auto.dich-vu-seo.376">
+                <strong>Tăng traffic tự nhiên:</strong> Thu hút lượng lớn khách
+                hàng tiềm năng đang có nhu cầu thực sự.
+              </li>
+              <li data-i18n="auto.dich-vu-seo.377">
+                <strong>Phát triển bền vững:</strong> Không sợ các đợt cập nhật
+                thuật toán của Google.
+              </li>
+              <li data-i18n="auto.dich-vu-seo.378">
+                <strong>Tối ưu chi phí:</strong> Hiệu quả lâu dài, chi phí rẻ
+                hơn nhiều so với chạy quảng cáo (Google Ads).
+              </li>
+              <li data-i18n="auto.dich-vu-seo.379">
+                <strong>Xây dựng uy tín:</strong> Website xuất hiện nhiều trên
+                kết quả tìm kiếm giúp tăng độ tin cậy cho thương hiệu.
+              </li>
+            </ul>
+          </div>
+          <div class="about-img" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="SEO Strategy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section-padding bg-cream-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="auto.dich-vu-seo.380">Quy trình thực hiện</span>
+          <h2 data-i18n="auto.dich-vu-seo.381">Cách chúng tôi đưa bạn lên Top</h2>
+        </div>
+
+        <div class="seo-process">
+          <div class="seo-step" data-aos="fade-up" data-aos-delay="100">
+            <div class="seo-step-icon"><i class="fas fa-search"></i></div>
+            <div>
+              <h3 data-i18n="auto.dich-vu-seo.382">1. Audit &amp; Nghiên cứu từ khóa</h3>
+              <p data-i18n="auto.dich-vu-seo.383">
+                Kiểm tra sức khỏe website hiện tại. Phân tích đối thủ và lập bộ
+                từ khóa toàn diện bao phủ toàn bộ ngành nghề.
+              </p>
+            </div>
+          </div>
+          <div class="seo-step" data-aos="fade-up" data-aos-delay="200">
+            <div class="seo-step-icon"><i class="fas fa-cogs"></i></div>
+            <div>
+              <h3 data-i18n="auto.dich-vu-seo.384">2. Tối ưu SEO Onpage &amp; Technical</h3>
+              <p data-i18n="auto.dich-vu-seo.385">
+                Tối ưu cấu trúc website, tốc độ tải trang, URL, thẻ meta,
+                heading và sửa các lỗi kỹ thuật ảnh hưởng đến SEO.
+              </p>
+            </div>
+          </div>
+          <div class="seo-step" data-aos="fade-up" data-aos-delay="300">
+            <div class="seo-step-icon"><i class="fas fa-pen-nib"></i></div>
+            <div>
+              <h3 data-i18n="auto.dich-vu-seo.386">3. Sáng tạo Content chuẩn EEAT</h3>
+              <p data-i18n="auto.dich-vu-seo.387">
+                Xây dựng nội dung chất lượng cao, hữu ích cho người dùng và đáp
+                ứng các tiêu chí đánh giá của Google.
+              </p>
+            </div>
+          </div>
+          <div class="seo-step" data-aos="fade-up" data-aos-delay="400">
+            <div class="seo-step-icon"><i class="fas fa-link"></i></div>
+            <div>
+              <h3 data-i18n="auto.dich-vu-seo.388">4. Xây dựng Backlink (Offpage)</h3>
+              <p data-i18n="auto.dich-vu-seo.389">
+                Triển khai các chiến dịch PR, Guest Post trên các trang báo lớn
+                và website uy tín cùng lĩnh vực.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="auto.dich-vu-seo.390">Bảng giá tham khảo</span>
+          <h2 data-i18n="auto.dich-vu-seo.391">Các gói dịch vụ SEO</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- SEO Basic -->
+          <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="pricing-header">
+              <h3 data-i18n="auto.dich-vu-seo.392">SEO Cơ bản</h3>
+              <div class="price" data-i18n="auto.div.dich-vu-seo.2650">
+                <span class="currency" data-i18n="auto.dich-vu-seo.393">VNĐ</span>
+                <span class="amount">3.000.000</span>
+                <span style="
+                    font-size: 1rem;
+                    color: var(--text-light);
+                    font-weight: 400;
+                    font-family: var(--font-body);
+                  " data-i18n="auto.dich-vu-seo.394">/tháng</span>
+              </div>
+              <p data-i18n="auto.dich-vu-seo.395">Phù hợp cho website mới, từ khóa ngách</p>
+            </div>
+            <div class="pricing-body">
+              <ul class="pricing-features">
+                <li data-i18n="auto.dich-vu-seo.396"><i class="fas fa-check"></i> Phân tích từ khóa cơ bản</li>
+                <li data-i18n="auto.dich-vu-seo.397"><i class="fas fa-check"></i> Tối ưu SEO Onpage</li>
+                <li data-i18n="auto.dich-vu-seo.398"><i class="fas fa-check"></i> 5 bài viết chuẩn SEO/tháng</li>
+                <li data-i18n="auto.dich-vu-seo.399">
+                  <i class="fas fa-check"></i> Báo cáo thứ hạng hàng tháng
+                </li>
+                <li data-i18n="auto.dich-vu-seo.400"><i class="fas fa-check"></i> Cam kết top 10 sau 6 tháng</li>
+              </ul>
+            </div>
+            <div class="pricing-footer">
+              <a href="lien-he.html" class="btn btn-outline w-full text-center" style="display: block" data-i18n="auto.dich-vu-seo.401">Chọn gói này</a>
+            </div>
+          </div>
+
+          <!-- SEO Standard -->
+          <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="200">
+            <div class="popular-badge" data-i18n="auto.div.dich-vu-seo.2651">Phổ biến nhất</div>
+            <div class="pricing-header">
+              <h3 data-i18n="auto.dich-vu-seo.402">SEO Tiêu chuẩn</h3>
+              <div class="price" data-i18n="auto.div.dich-vu-seo.2652">
+                <span class="currency" data-i18n="auto.dich-vu-seo.403">VNĐ</span>
+                <span class="amount">6.000.000</span>
+                <span style="
+                    font-size: 1rem;
+                    color: var(--text-light);
+                    font-weight: 400;
+                    font-family: var(--font-body);
+                  " data-i18n="auto.dich-vu-seo.404">/tháng</span>
+              </div>
+              <p data-i18n="auto.dich-vu-seo.405">Phù hợp cho doanh nghiệp vừa và nhỏ</p>
+            </div>
+            <div class="pricing-body">
+              <ul class="pricing-features">
+                <li data-i18n="auto.dich-vu-seo.406">
+                  <i class="fas fa-check"></i> Phân tích từ khóa chuyên sâu
+                </li>
+                <li data-i18n="auto.dich-vu-seo.407">
+                  <i class="fas fa-check"></i> Tối ưu SEO Onpage &amp; Offpage
+                </li>
+                <li data-i18n="auto.dich-vu-seo.408">
+                  <i class="fas fa-check"></i> 12 bài viết chuẩn SEO/tháng
+                </li>
+                <li data-i18n="auto.dich-vu-seo.409">
+                  <i class="fas fa-check"></i> Xây dựng backlink chất lượng
+                </li>
+                <li data-i18n="auto.dich-vu-seo.410">
+                  <i class="fas fa-check"></i> Báo cáo thứ hạng 2 tuần/lần
+                </li>
+                <li data-i18n="auto.dich-vu-seo.411"><i class="fas fa-check"></i> Cam kết top 5 sau 6 tháng</li>
+              </ul>
+            </div>
+            <div class="pricing-footer">
+              <a href="lien-he.html" class="btn btn-primary w-full text-center" style="display: block" data-i18n="auto.dich-vu-seo.412">Chọn gói này</a>
+            </div>
+          </div>
+
+          <!-- SEO Pro -->
+          <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="pricing-header">
+              <h3 data-i18n="auto.dich-vu-seo.413">SEO Tổng thể</h3>
+              <div class="price" data-i18n="auto.div.dich-vu-seo.2653">
+                <span class="currency" data-i18n="auto.dich-vu-seo.414">VNĐ</span>
+                <span class="amount">10.000.000</span>
+                <span style="
+                    font-size: 1rem;
+                    color: var(--text-light);
+                    font-weight: 400;
+                    font-family: var(--font-body);
+                  " data-i18n="auto.dich-vu-seo.415">/tháng</span>
+              </div>
+              <p data-i18n="auto.dich-vu-seo.416">Phù hợp cho thị trường cạnh tranh cao</p>
+            </div>
+            <div class="pricing-body">
+              <ul class="pricing-features">
+                <li data-i18n="auto.dich-vu-seo.417"><i class="fas fa-check"></i> Chiến lược SEO tổng thể</li>
+                <li data-i18n="auto.dich-vu-seo.418">
+                  <i class="fas fa-check"></i> Tối ưu UI/UX &amp; Tốc độ tải trang
+                </li>
+                <li data-i18n="auto.dich-vu-seo.419">
+                  <i class="fas fa-check"></i> 20+ bài viết chuẩn SEO/tháng
+                </li>
+                <li data-i18n="auto.dich-vu-seo.420"><i class="fas fa-check"></i> Xây dựng hệ thống Entity</li>
+                <li data-i18n="auto.dich-vu-seo.421"><i class="fas fa-check"></i> Báo cáo chi tiết hàng tuần</li>
+                <li data-i18n="auto.dich-vu-seo.422">
+                  <i class="fas fa-check"></i> Cam kết top 3 sau 6-9 tháng
+                </li>
+              </ul>
+            </div>
+            <div class="pricing-footer">
+              <a href="lien-he.html" class="btn btn-outline w-full text-center" style="display: block" data-i18n="auto.dich-vu-seo.423">Chọn gói này</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container" data-aos="zoom-in">
+        <h2 class="mb-20" data-i18n="auto.dich-vu-seo.424">Bạn muốn website lên Top Google?</h2>
+        <p class="mb-30 text-lg" data-i18n="auto.dich-vu-seo.425">
+          Hãy để chuyên gia của chúng tôi phân tích và tư vấn chiến lược SEO
+          miễn phí cho website của bạn.
+        </p>
+        <a href="lien-he.html" class="btn btn-white" data-i18n="auto.dich-vu-seo.426">Nhận tư vấn SEO miễn phí</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="trang-chu.html" class="footer-logo" data-i18n="auto.dich-vu-seo.427">Synel.</a>
+            <p class="footer-desc" data-i18n="footer.desc">
+              Synel Agency - Đối tác tin cậy trong lĩnh vực thiết kế website và
+              SEO tổng thể, giúp doanh nghiệp bứt phá doanh thu trên môi trường
+              số.
+            </p>
+            <div class="social-links">
+              <a href="https://www.facebook.com/LiamSynel/" class="social-link" target="_blank"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://zalo.me/0369352326" class="social-link" target="_blank"><i class="fas fa-comment"></i></a>
+              <a href="https://t.me/SynelVN" class="social-link" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-title" data-i18n="footer.services">Dịch vụ</h4>
+            <ul class="footer-links">
+              <li><a href="dich-vu-thiet-ke-website.html" data-i18n="footer.webDesign">Thiết kế Website</a></li>
+              <li><a href="dich-vu-seo.html" data-i18n="footer.seo">SEO Tổng thể</a></li>
+              <li><a href="dich-vu-thiet-ke-website.html" data-i18n="footer.ecommerce">Web Bán hàng</a></li>
+              <li><a href="dich-vu.html" data-i18n="footer.speed">Tối ưu Tốc độ</a></li>
+              <li><a href="dich-vu.html" data-i18n="footer.maintenance">Bảo trì Website</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-title" data-i18n="footer.links">Liên kết</h4>
+            <ul class="footer-links">
+              <li><a href="gioi-thieu.html" data-i18n="footer.about">Về chúng tôi</a></li>
+              <li><a href="du-an.html" data-i18n="nav.portfolio">Dự án</a></li>
+              <li><a href="bai-viet.html" data-i18n="nav.blog">Blog</a></li>
+              <li><a href="lien-he.html" data-i18n="nav.contact">Liên hệ</a></li>
+              <li><a href="lien-he.html" data-i18n="auto.dich-vu-seo.428">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-title" data-i18n="footer.contactTitle">Liên hệ</h4>
+            <ul class="footer-contact">
+              <li data-i18n="auto.dich-vu-seo.429">
+                <i class="fas fa-map-marker-alt"></i> 411 Tôn Đức Thắng, Hòa Khánh, TP. Đà Nẵng
+              </li>
+              <li><i class="fas fa-phone-alt"></i> 0369 352 326</li>
+              <li data-i18n="auto.dich-vu-seo.430"><i class="fas fa-envelope"></i> minhtrong.sinel@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-i18n="auto.dich-vu-seo.431">© 2024 Synel Agency. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-contact">
+      <a href="https://zalo.me/0369352326" class="floating-btn zalo" target="_blank" rel="noopener noreferrer" aria-label="Zalo">
+        <i class="fas fa-comment"></i>
+      </a>
+      <a href="tel:0369352326" class="floating-btn phone" aria-label="Phone">
+        <i class="fas fa-phone"></i>
+      </a>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/three-bg.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
+  
+
+</body></html>
